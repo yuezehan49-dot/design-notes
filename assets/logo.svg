@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 112" role="img" aria-labelledby="title desc">
+  <title id="title">设计笔记 · Design Notes</title>
+  <desc id="desc">一本打开的设计笔记：左页是记录线，右页是构图框、落日与色点。</desc>
+  <defs>
+    <linearGradient id="cover" x1="8" y1="10" x2="96" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#163154"/>
+      <stop offset="1" stop-color="#0b1a30"/>
+    </linearGradient>
+    <linearGradient id="page" x1="28" y1="22" x2="86" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffaf1"/>
+      <stop offset="1" stop-color="#f3e6d2"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="58" y1="36" x2="80" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#245888"/>
+      <stop offset="1" stop-color="#0e2a48"/>
+    </linearGradient>
+    <style>
+      .word { fill: #1b2433; font-family: "WenQuanYi Micro Hei", "Noto Serif SC", "Songti SC", serif; }
+      .sub { fill: #5d6b7c; font-family: "Helvetica Neue", Arial, sans-serif; }
+      @media (prefers-color-scheme: dark) {
+        .word { fill: #f6f0e6; }
+        .sub { fill: #b7c2d0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Self-contained mark: readable on GitHub light (#ffffff) and dark (#0d1117) canvases. -->
+  <rect x="8" y="10" width="92" height="92" rx="22" fill="url(#cover)"/>
+  <rect x="21" y="23" width="31" height="66" rx="4" fill="#dccbb3"/>
+  <rect x="50" y="23" width="37" height="66" rx="4" fill="url(#page)"/>
+  <path d="M51.5 23v66" stroke="#c4b093" stroke-width="1.5"/>
+  <path d="M27 38h18M27 48h15M27 58h18M27 68h12" stroke="#8a6a4a" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="57" y="34" width="23" height="27" rx="3" fill="url(#sea)"/>
+  <circle cx="73" cy="44" r="4" fill="#ffb37e"/>
+  <path d="M57 53.5c4.4-3.2 8.6-3 12.4-.2 3.1 2.2 6.2 2.3 10.6.1V61H57Z" fill="#143250"/>
+  <circle cx="61.2" cy="73.2" r="3.2" fill="#ffb37e"/>
+  <circle cx="70.4" cy="73.2" r="3.2" fill="#efe2cc"/>
+  <circle cx="79.6" cy="73.2" r="3.2" fill="#7ea0c4"/>
+  <path d="M78 23h9v11l-4.5-3.2L78 34Z" fill="#ffb37e"/>
+
+  <text class="word" x="120" y="58" font-size="34" font-weight="700" letter-spacing="3">设计笔记</text>
+  <text class="sub" x="122" y="84" font-size="13" letter-spacing="3.4">DESIGN NOTES</text>
+</svg>
